@@ -1,0 +1,7 @@
+.layout {
+  min-height: 100vh;
+}
+
+.layout__main {
+  padding-top: var(--topbar-height);
+}

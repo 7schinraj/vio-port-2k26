@@ -1,0 +1,163 @@
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--topbar-height);
+  background: transparent;
+  z-index: 1000;
+}
+
+.topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: calc(100% - 1rem);
+  margin-top: 0.5rem;
+  border-radius: var(--radius-full);
+  background: var(--bg-topbar);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-sm);
+  padding: 0 clamp(0.7rem, 2.4vw, 1.1rem);
+  position: relative;
+  border: 1px solid color-mix(in srgb, var(--border-color) 40%, transparent);
+}
+
+/* Animated gradient border - main beam */
+.topbar__inner::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: conic-gradient(
+    from var(--gradient-angle, 0deg),
+    transparent 0%,
+    var(--primary-light) 8%,
+    var(--primary) 12%,
+    transparent 22%,
+    transparent 48%,
+    var(--primary-dark) 56%,
+    var(--primary-light) 60%,
+    transparent 70%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: borderRotate 6s linear infinite;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+/* Soft outer glow trail */
+.topbar__inner::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--gradient-angle, 0deg),
+    transparent 0%,
+    color-mix(in srgb, var(--primary-light) 18%, transparent) 8%,
+    color-mix(in srgb, var(--primary) 12%, transparent) 12%,
+    transparent 24%,
+    transparent 48%,
+    color-mix(in srgb, var(--primary-dark) 14%, transparent) 56%,
+    color-mix(in srgb, var(--primary-light) 16%, transparent) 60%,
+    transparent 72%
+  );
+  filter: blur(6px);
+  animation: borderRotate 6s linear infinite;
+  opacity: 0;
+  pointer-events: none;
+  z-index: -1;
+  transition: opacity 0.6s ease;
+}
+
+.topbar__inner:hover::after {
+  opacity: 1;
+}
+
+@property --gradient-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes borderRotate {
+  to {
+    --gradient-angle: 360deg;
+  }
+}
+
+.topbar__logo-text {
+  font-size: var(--text-xl);
+  font-weight: 800;
+}
+
+.topbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.topbar__nav-link {
+  padding: 0.5rem 0.9rem;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-muted);
+  border-radius: var(--radius-full);
+  transition: var(--transition);
+}
+
+.topbar__nav-link:hover {
+  color: var(--text-primary);
+  background: var(--primary-bg);
+}
+
+.topbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.topbar__theme-btn,
+.topbar__menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background: var(--bg-card);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+
+.topbar__theme-btn:hover,
+.topbar__menu-btn:hover {
+  border-color: var(--border-color-hover);
+  color: var(--text-primary);
+  transform: translateY(-1px);
+}
+
+.topbar__menu-btn {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .topbar__nav { display: none; }
+  .topbar__menu-btn { display: flex; }
+  .topbar__inner {
+    border-radius: var(--radius-xl);
+  }
+}

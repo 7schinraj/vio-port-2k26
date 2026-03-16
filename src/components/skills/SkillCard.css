@@ -1,0 +1,41 @@
+.skill-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.8rem;
+  background: var(--bg-card);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  transition: var(--transition-slow);
+  cursor: default;
+}
+
+.skill-chip:hover {
+  border-color: color-mix(in srgb, var(--primary) 35%, transparent);
+  background: var(--primary-bg);
+  transform: translateY(-1px);
+}
+
+.skill-chip__icon {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.skill-chip:hover .skill-chip__icon {
+  color: var(--primary);
+}
+
+.skill-chip__name {
+  font-size: clamp(0.8rem, 2.5vw, var(--text-xs));
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.skill-chip:hover .skill-chip__name {
+  color: var(--text-primary);
+}

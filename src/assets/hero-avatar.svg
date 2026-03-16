@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" fill="none">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#0f2027" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <!-- Accent glow -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Formal IT Suit Gradient -->
+    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    
+    <!-- Lighter Skin Tone -->
+    <linearGradient id="skin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fdf0d5" />
+      <stop offset="100%" stop-color="#e8c7a5" />
+    </linearGradient>
+
+    <!-- Hair Color (Dark Brown/Black) -->
+    <linearGradient id="hairBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c1917" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+
+    <clipPath id="circleClip">
+      <circle cx="250" cy="250" r="250" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#circleClip)">
+    <!-- Base Background & Glow -->
+    <rect width="500" height="500" fill="url(#bgGrad)" />
+    <circle cx="250" cy="250" r="300" fill="url(#glow)" />
+
+    <!-- Tech Grid Background Pattern -->
+    <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+      <line x1="0" y1="100" x2="500" y2="100" />
+      <line x1="0" y1="200" x2="500" y2="200" />
+      <line x1="0" y1="300" x2="500" y2="300" />
+      <line x1="0" y1="400" x2="500" y2="400" />
+      <line x1="100" y1="0" x2="100" y2="500" />
+      <line x1="200" y1="0" x2="200" y2="500" />
+      <line x1="300" y1="0" x2="300" y2="500" />
+      <line x1="400" y1="0" x2="400" y2="500" />
+    </g>
+
+    <!-- Floating Code Symbols -->
+    <path d="M 60 180 L 40 200 L 60 220" stroke="#a78bfa" stroke-width="2" stroke-opacity="0.5" stroke-linecap="round" fill="none" />
+    <path d="M 80 180 L 100 200 L 80 220" stroke="#a78bfa" stroke-width="2" stroke-opacity="0.5" stroke-linecap="round" fill="none" />
+    <path d="M 440 280 L 420 300 L 440 320" stroke="#a78bfa" stroke-width="2" stroke-opacity="0.5" stroke-linecap="round" fill="none" />
+    <path d="M 460 280 L 480 300 L 460 320" stroke="#a78bfa" stroke-width="2" stroke-opacity="0.5" stroke-linecap="round" fill="none" />
+
+    <!-- IT Professional Body / Formal Suit Base -->
+    <path d="M 60 500 C 60 370 120 320 250 320 C 380 320 440 370 440 500 Z" fill="url(#suitGrad)" />
+    
+    <!-- White Shirt -->
+    <path d="M 250 450 L 160 320 Q 250 300 340 320 Z" fill="#ffffff" />
+    
+    <!-- Crisp Shirt Collar -->
+    <path d="M 160 320 L 220 370 L 250 330 Z" fill="#e2e8f0" />
+    <path d="M 340 320 L 280 370 L 250 330 Z" fill="#f1f5f9" />
+
+    <!-- Sharp Corporate Tie (Deep Blue/Teal) -->
+    <path d="M 235 360 L 265 360 L 258 500 L 242 500 Z" fill="#7c3aed" />
+    <!-- Tie Knot -->
+    <path d="M 238 335 L 262 335 L 268 360 L 232 360 Z" fill="#6d28d9" />
+    <!-- Tie Highlight/Detail -->
+    <line x1="250" y1="360" x2="250" y2="480" stroke="#a78bfa" stroke-width="1.5" opacity="0.5" />
+
+    <!-- Suit Lapels (Sharp IT look) -->
+    <!-- Left Lapel -->
+    <path d="M 160 320 L 90 500 L 210 500 L 220 380 Z" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+    <path d="M 160 320 L 80 400 L 130 400 Z" fill="#1e293b" />
+    <!-- Right Lapel -->
+    <path d="M 340 320 L 410 500 L 290 500 L 280 380 Z" fill="#020617" stroke="#1e293b" stroke-width="1" />
+    <path d="M 340 320 L 420 400 L 370 400 Z" fill="#0f172a" />
+
+    <!-- Neck Base -->
+    <path d="M 200 250 L 300 250 L 300 350 L 200 350 Z" fill="#e8c7a5" />
+    <!-- Neck shadow -->
+    <path d="M 200 275 Q 250 310 300 275 L 300 350 L 200 350 Z" fill="#cca380" />
+    <path d="M 245 320 C 245 320 250 330 255 320" fill="#ae8362" opacity="0.6" />
+
+    <!-- Proper Form Ears -->
+    <path d="M 165 180 Q 155 180 155 200 Q 155 220 165 220 Z" fill="#e8c7a5" />
+    <path d="M 335 180 Q 345 180 345 200 Q 345 220 335 220 Z" fill="#e8c7a5" />
+
+    <!-- Boy Face Structure (Structured & Pro) -->
+    <path d="M 165 140 C 165 140 165 210 165 240 C 165 285 205 320 250 320 C 295 320 335 285 335 240 C 335 210 335 140 335 140 Z" fill="url(#skin)" />
+
+    <!-- Sharp Modern IT Haircut (Combed Over) -->
+    <path d="M 155 160 C 150 110 190 65 250 65 C 310 65 350 110 345 160 C 340 140 320 100 250 100 C 180 100 160 140 155 160 Z" fill="url(#hairBase)" />
+    <!-- Hair Parting & Volume -->
+    <path d="M 180 100 C 180 55 230 45 270 55 C 320 70 340 120 340 120 C 330 90 280 80 250 85 C 220 90 200 110 180 100 Z" fill="url(#hairBase)" />
+    <path d="M 180 75 Q 240 60 300 80" stroke="#3f3f46" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.3" />
+    <path d="M 190 90 Q 240 75 290 95" stroke="#3f3f46" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.3" />
+    
+    <!-- Clean Sideburns -->
+    <path d="M 165 140 L 170 195 L 165 190 Z" fill="url(#hairBase)" />
+    <path d="M 335 140 L 330 195 L 335 190 Z" fill="url(#hairBase)" />
+
+    <!-- Sharp IT Brows -->
+    <path d="M 185 165 Q 210 160 230 165" stroke="url(#hairBase)" stroke-width="6" stroke-linecap="square" fill="none" />
+    <path d="M 315 165 Q 290 160 270 165" stroke="url(#hairBase)" stroke-width="6" stroke-linecap="square" fill="none" />
+
+    <!-- IT Glasses (Chic/Modern Frameless or Half-Frame) -->
+    <rect x="180" y="175" width="55" height="35" rx="5" stroke="#334155" stroke-width="4" fill="#ffffff" fill-opacity="0.15" />
+    <rect x="265" y="175" width="55" height="35" rx="5" stroke="#334155" stroke-width="4" fill="#ffffff" fill-opacity="0.15" />
+    <path d="M 235 185 Q 250 180 265 185" stroke="#334155" stroke-width="4" fill="none" />
+    <!-- Glasses Glare -->
+    <line x1="185" y1="185" x2="205" y2="200" stroke="#ffffff" stroke-width="3" opacity="0.5" stroke-linecap="round" />
+    <line x1="270" y1="185" x2="290" y2="200" stroke="#ffffff" stroke-width="3" opacity="0.5" stroke-linecap="round" />
+
+    <!-- Focused Boy Eyes -->
+    <circle cx="210" cy="192" r="5" fill="#1c1917" />
+    <circle cx="290" cy="192" r="5" fill="#1c1917" />
+    <!-- Catchlights -->
+    <circle cx="212" cy="190" r="1.5" fill="#ffffff" />
+    <circle cx="292" cy="190" r="1.5" fill="#ffffff" />
+
+    <!-- Straight Bridge Nose -->
+    <path d="M 250 185 L 250 245" stroke="#cca380" stroke-width="3" stroke-linecap="round" fill="none" />
+    <path d="M 242 245 C 242 250 258 250 258 245" stroke="#cca380" stroke-width="3" stroke-linecap="round" fill="none" />
+
+    <!-- Confident Professional Smile -->
+    <path d="M 225 280 Q 250 290 275 280" stroke="#ba866b" stroke-width="3" stroke-linecap="round" fill="none" />
+    <!-- Dimples/Smile lines -->
+    <path d="M 218 275 Q 220 280 222 281" stroke="#ba866b" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5" />
+    <path d="M 282 275 Q 280 280 278 281" stroke="#ba866b" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5" />
+
+    <!-- Clean Cut Jaw/Chin Outline -->
+    <path d="M 240 310 Q 250 315 260 310" stroke="#cca380" stroke-width="2" stroke-linecap="round" fill="none" />
+
+  </g>
+</svg>

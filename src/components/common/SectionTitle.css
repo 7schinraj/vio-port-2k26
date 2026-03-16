@@ -1,0 +1,30 @@
+.section-title {
+  margin-bottom: var(--section-title-gap);
+}
+
+.section-title--center {
+  text-align: center;
+}
+
+.section-title--left {
+  text-align: left;
+}
+
+.section-title__heading {
+  font-size: clamp(1.7rem, 2.8vw, var(--text-3xl));
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.7rem;
+}
+
+.section-title__subtitle {
+  font-size: clamp(1rem, 1.8vw, 1.08rem);
+  color: var(--text-muted);
+  max-width: 620px;
+  line-height: 1.75;
+}
+
+.section-title--center .section-title__subtitle {
+  margin-left: auto;
+  margin-right: auto;
+}
